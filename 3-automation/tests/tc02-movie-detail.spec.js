@@ -1,4 +1,6 @@
 // @ts-check
+const fs = require('fs');
+const path = require('path');
 /**
  * TC-02 — Automated for HOYTS NZ (Playwright Test, JavaScript).
  *
@@ -27,17 +29,27 @@
 const { test } = require('@playwright/test');
 const { HomePage } = require('../pages/HomePage');
 const { MovieDetailPage } = require('../pages/MovieDetailPage');
+const rootEnvPath = path.join(__dirname, '..', '..', '.env');
 
 test.describe('TC-02 — Home movie card → detail', () => {
   test('clicks poster or title on a card and validates detail page', async ({
     page,
     baseURL,
   }) => {
+    if (!fs.existsSync(rootEnvPath)) {
+      throw new Error(
+        'Missing required environment file: ../.env (repository root). ' +
+          'Create it from .env.example before running this test.'
+      );
+    }
+
     const title = process.env.TEST_MOVIE_TITLE?.trim();
-    test.skip(
-      !title,
-      'Set TEST_MOVIE_TITLE in the repository root `.env` (e.g. Project Hail Mary).'
-    );
+    if (!title) {
+      throw new Error(
+        'Missing TEST_MOVIE_TITLE in root .env. ' +
+          'Set an exact movie title shown on the homepage (e.g. Project Hail Mary).'
+      );
+    }
 
     const home = new HomePage(page);
     const detail = new MovieDetailPage(page);
