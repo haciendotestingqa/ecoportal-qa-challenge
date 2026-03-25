@@ -72,10 +72,10 @@ npm test
   PW_MAXIMIZED=1 npx playwright test --headed
   ```
 
-- Slower actions + extra time **right after opening** the detail URL + **5 s** at the end (good with `--headed`):
+- Maximized Chromium window + Detail snapshot in the terminal + Slower actions + Extra time **right after opening** the detail URL + **5 s** at the end (good with `--headed`):
 
   ```bash
-  PW_MAXIMIZED=1 PW_SLOW_MO=250 PW_DETAIL_ARRIVAL_MS=1000 PW_DETAIL_PAUSE_MS=5000 npx playwright test --headed
+   PW_MAXIMIZED=1 PW_DETAIL_LOG=1 PW_SLOW_MO=250 PW_DETAIL_ARRIVAL_MS=1000 PW_DETAIL_PAUSE_MS=5000 npx playwright test --headed
   ```
 
 ### Windows — PowerShell
