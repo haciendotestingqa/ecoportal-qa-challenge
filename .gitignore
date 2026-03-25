@@ -1,0 +1,18 @@
+.env
+.env.*
+!.env.example
+
+node_modules/
+dist/
+coverage/
+
+playwright-report/
+test-results/
+
+# Jira import/export artifacts
+2-execution/jira/output/
+2-execution/jira/incidents-jira.json
+2-execution/jira/push-incidents-to-jira.mjs
+2-execution/jira/push-test-cases-to-jira.mjs
+3-automation/.jira-cache/
+3-automation/.auth/
