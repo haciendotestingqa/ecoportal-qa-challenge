@@ -1,6 +1,6 @@
 // @ts-check
 /**
- * TC-02 — Automated regression for HOYTS NZ (Playwright Test, JavaScript).
+ * TC-02 — Automated for HOYTS NZ (Playwright Test, JavaScript).
  *
  * Why this file exists
  * - Mirrors the Gherkin scenario "Navigate from homepage movie card to movie detail page"
@@ -15,9 +15,9 @@
  * - `pages/HomePage.js` — homepage navigation and opening a movie from the listing.
  * - `pages/MovieDetailPage.js` — detail URL/hero/actions/synopsis assertions + optional PW_DETAIL_LOG table.
  *
- * Configuration
+ * Configuration (.env)
  * - TEST_MOVIE_TITLE (required): must match the visible link text on the homepage for that movie.
- * - BASE_URL: optional; see playwright.config.js and root .env.
+ * - BASE_URL (required): test page address (default: https://www.hoyts.co.nz)
  * - PW_DETAIL_LOG=1: optional; prints a console.table of captured fields after the test passes (debugging).
  * - PW_DETAIL_ARRIVAL_MS: optional; wait after detail URL loads, before hero assertions (e.g. 1000).
  * - PW_DETAIL_PAUSE_MS: optional; e.g. 5000 to stay 5s on the detail page after checks (use with --headed).

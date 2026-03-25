@@ -10,10 +10,11 @@ The setup below was verified on a **virtual machine running Ubuntu 24.04.4 LTS**
 
 ## Requirements (all platforms)
 
+- A local copy of this repository (clone it first with `git clone https://github.com/haciendotestingqa/Practical_Challenge_QA_ecoPortal.git`)
 - **Node.js 18+** ([nodejs.org](https://nodejs.org/) or your OS package manager)
 - **npm** (bundled with Node)
 - Network access to [https://www.hoyts.co.nz](https://www.hoyts.co.nz/) (and to npm registry for install)
-- A **`.env` file at the repository root** with `TEST_MOVIE_TITLE` (see Configuration)
+- A root **`.env` file** created by copying [`../.env.example`](../.env.example), then setting `TEST_MOVIE_TITLE`
 
 ### Ubuntu / Linux
 
@@ -36,8 +37,9 @@ Variables are read from **`.env` at the repository root** (one level above `3-au
 
 | Variable | Required | Description |
 |----------|----------|-------------|
-| `BASE_URL` | No | Defaults to `https://www.hoyts.co.nz` |
+| `BASE_URL` | - | Defaults to `https://www.hoyts.co.nz` |
 | `TEST_MOVIE_TITLE` | **Yes** | Exact title as shown on the homepage (e.g. `Project Hail Mary`). The movie must appear in the **Now Showing** carousel (or another `.movie-slide` on the home). |
+| `PW_DETAIL_LOG` | No | Set to `1` to print a `console.table` with captured detail-page fields after the test passes (debugging). |
 | `PW_DETAIL_ARRIVAL_MS` | No | After the browser is on `/movies/...`, **wait** this many milliseconds **before** the hero assertions (e.g. `1000` lets layout/API content settle). Unset/`0` = no extra wait. |
 | `PW_DETAIL_PAUSE_MS` | No | After detail assertions pass, **wait** this many milliseconds on the movie page (e.g. `5000` = 5 seconds). Use with `--headed` to read the hero; unset/`0` = no pause (default for CI). |
 | `PW_SLOW_MO` | No | **Slow motion** between Playwright actions in ms (e.g. `250`). Set in `.env` or the shell; unset = normal speed. |
@@ -50,7 +52,7 @@ Example: copy [`.env.example`](../.env.example) to `.env` and set `TEST_MOVIE_TI
 ### Ubuntu / Linux / macOS (bash or zsh)
 
 ```bash
-cd 3-automation
+cd Practical_Challenge_QA_ecoPortal/3-automation
 npm install
 npx playwright install
 npm test
@@ -79,7 +81,7 @@ npm test
 ### Windows — PowerShell
 
 ```powershell
-cd 3-automation
+cd Practical_Challenge_QA_ecoPortal/3-automation
 npm install
 npx playwright install
 npm test
@@ -107,7 +109,7 @@ npm test
 ### Windows — Command Prompt (cmd)
 
 ```bat
-cd 3-automation
+cd Practical_Challenge_QA_ecoPortal/3-automation
 npm install
 npx playwright install
 npm test

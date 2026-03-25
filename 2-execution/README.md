@@ -1,31 +1,37 @@
-# 2. Execution of Test cases and report of TC and incidents (Jira)
+# 2. Test Execution and Incident Reporting
 
-As requested, the test cases defined in [`1-planning/HOYTS-NZ-test-planning.feature`](../1-planning/HOYTS-NZ-test-planning.feature) were executed, and some incidents were identified during execution.
+This folder contains manual execution outputs for the Gherkin test cases and the resulting incident tracking artifacts.
 
-Test cases and incidents were tracked in Jira and are also available in the CSV source files in this folder:
+## Scope and Source
 
-**Jira project:** [haciendotestingqa.atlassian.net](https://haciendotestingqa.atlassian.net)
+- Execution scope is based on [`1-planning/HOYTS-NZ-test-planning.feature`](../1-planning/HOYTS-NZ-test-planning.feature).
+- As requested, the planned test cases were executed and incidents were identified during execution.
 
-**Evidence of Incidents tracked in Jira (videos):** [Google Drive folder](https://drive.google.com/drive/folders/1JLXWuCx5b4f5HY3dStTqC05sW0dGMjdD?usp=drive_link)
+## Jira Tracking
 
+- **Jira project:** [haciendotestingqa.atlassian.net](https://haciendotestingqa.atlassian.net)
+- To view Jira issues, you need an Atlassian account ([create one for free](https://www.atlassian.com/software/jira/free)).
+- **Incident evidence (videos):** [Google Drive folder](https://drive.google.com/drive/folders/1JLXWuCx5b4f5HY3dStTqC05sW0dGMjdD?usp=drive_link)
+
+## CSV Sources
+
+If Jira is not available, the same source data is available in CSV format:
 
 - [`jira/test-cases-import.csv`](./jira/test-cases-import.csv)
 - [`jira/incidents-jira-import.csv`](./jira/incidents-jira-import.csv)
 
-To view issues in Jira you need an **Atlassian account**. You can [create one for free](https://www.atlassian.com/software/jira/free).
+## Execution Reports
 
-If you want to review the full Gherkin test cases, see:
+Detailed execution and incident reports:
 
-- [`1-planning/HOYTS-NZ-test-planning.feature`](../1-planning/HOYTS-NZ-test-planning.feature)
-
-For more context on the incidents and test cases added to Jira (execution results, summaries, and traceability), see the following reports:
-
-- [`HOYS-NZ-incidents-log.md`](./HOYS-NZ-incidents-log.md)
 - [`HOYS-NZ-test-execution-report.md`](./HOYS-NZ-test-execution-report.md)
+- [`HOYS-NZ-incidents-log.md`](./HOYS-NZ-incidents-log.md)
 
-For additional context, you can also refer to the 1-planning/README.md (test planning) and 3-automation/README.md (Playwright automation) readmes;
+## Related Documentation
 
-- [`../1-planning/README.md`](../1-planning/README.md)
-- [`../3-automation/README.md`](../3-automation/README.md)
+For full context across all stages:
+
+- [`../1-planning/README.md`](../1-planning/README.md) (test planning)
+- [`../3-automation/README.md`](../3-automation/README.md) (Playwright automation)
 
 
