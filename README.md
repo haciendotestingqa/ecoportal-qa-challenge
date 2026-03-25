@@ -10,7 +10,7 @@ This repository contains the deliverables for the ecoPortal QA technical assessm
 
 - [`1-planning/`](./1-planning/): Test planning in Gherkin; see [`1-planning/README.md`](./1-planning/README.md) for [`HOYTS-NZ-test-planning.feature`](./1-planning/HOYTS-NZ-test-planning.feature).
 - [`2-execution/`](./2-execution/): Manual execution outputs, including incidents log (INC) and metrics; see [`2-execution/README.md`](./2-execution/README.md).
-- [`3-automation/`](./3-automation/): Playwright in JavaScript (**TC-02** — home movie card click → detail); see [`3-automation/README.md`](./3-automation/README.md). Root [`.env`](./.env) variables include `BASE_URL` (optional) and **`TEST_MOVIE_TITLE`** (exact title as on the homepage).
+- [`3-automation/`](./3-automation/): Playwright in JavaScript (**TC-02** — home movie card click → detail); see [`3-automation/README.md`](./3-automation/README.md). Root [`.env.example`](./.env.example) variables include `BASE_URL` (optional) and **`TEST_MOVIE_TITLE`** (exact title as on the homepage).
 
 ## Incident tracking (INC)
 
