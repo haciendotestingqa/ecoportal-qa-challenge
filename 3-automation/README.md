@@ -10,7 +10,7 @@ The setup below was verified on a **virtual machine running Ubuntu 24.04.4 LTS**
 
 ## Requirements (all platforms)
 
-- A local copy of this repository (clone it first with `git clone https://github.com/haciendotestingqa/Practical_Challenge_QA_ecoPortal.git`)
+- A local copy of this repository (clone it first with `git clone https://github.com/haciendotestingqa/ecoportal-qa-challenge.git`)
 - **Node.js 18+** ([nodejs.org](https://nodejs.org/) or your OS package manager)
 - **npm** (bundled with Node)
 - Network access to [https://www.hoyts.co.nz](https://www.hoyts.co.nz/) (and to npm registry for install)
@@ -52,7 +52,7 @@ Example: copy [`.env.example`](../.env.example) to `.env` and set `TEST_MOVIE_TI
 ### Ubuntu / Linux / macOS (bash or zsh)
 
 ```bash
-cd Practical_Challenge_QA_ecoPortal/3-automation
+cd ecoportal-qa-challenge/3-automation
 npm install
 npx playwright install
 npm test
@@ -81,7 +81,7 @@ npm test
 ### Windows — PowerShell
 
 ```powershell
-cd Practical_Challenge_QA_ecoPortal/3-automation
+cd ecoportal-qa-challenge/3-automation
 npm install
 npx playwright install
 npm test
@@ -109,7 +109,7 @@ npm test
 ### Windows — Command Prompt (cmd)
 
 ```bat
-cd Practical_Challenge_QA_ecoPortal/3-automation
+cd ecoportal-qa-challenge/3-automation
 npm install
 npx playwright install
 npm test

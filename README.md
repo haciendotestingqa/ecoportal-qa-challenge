@@ -1,5 +1,10 @@
 # ecoPortal QA Technical Challenge Submission
 
+[![Playwright](https://img.shields.io/badge/Playwright-E2E-2EAD33?logo=playwright&logoColor=white)](https://playwright.dev/)
+[![Node.js](https://img.shields.io/badge/Node.js-18%2B-339933?logo=nodedotjs&logoColor=white)](https://nodejs.org/)
+
+**Hecho por** [@haciendotestingqa](https://github.com/haciendotestingqa)
+
 This repository contains the deliverables for the ecoPortal QA technical assessment based on the HOYTS NZ website.
 
 ## Test Target Website
